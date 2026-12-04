@@ -1,0 +1,12 @@
+{
+  "max_len": 100,
+  "max_words": 20000,
+  "padding": "pre",
+  "truncating": "post",
+  "bert_max_length": 128,
+  "classes": [
+    "Negative",
+    "Neutral",
+    "Positive"
+  ]
+}
